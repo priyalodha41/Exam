@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    
+
+    <div class="container">
+        <h3 class="text-center mt-3 mb-5">Recipe Book</h3>
+
+        <form action="" id="input-form">
+        
+          <div class="row">
+                 <div class="col-6">
+                <label for="title"  class="form-label">Title :</label>
+                <input type="text" placeholder="Enter a title" class="form-control" id="title" required>
+           </div>
+
+                
+           <div class="col-6">
+                   <label for="ingredients"  class="form-label">Ingredients:</label>
+                    <input type="text" placeholder="Enter your Ingredients" class="form-control" id="ingredients" required>
+           </div>
+
+           <div class="col-6">
+                 <label for="instructions"  class="form-label mt-3">Instructions:</label>
+                <input type="text" placeholder="Enter your Instructions" class="form-control" id="instructions" required>
+
+           </div>
+
+           <div class="col-6">
+                 <label for="cuisine"  class="form-label mt-3">Cuisine:</label>
+                <input type="text" placeholder="What type of cuisine is this Recipe is" class="form-control" id="cuisine" required>
+           </div>
+          </div>
+
+
+          <button id="sumbit" class="btn btn-primary mt-4" onclick="window.location=`./recipe.html`">Submit</button>
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
